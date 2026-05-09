@@ -1,0 +1,10 @@
+# Python Backend
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Next.js Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env
+frontend/.env.local
